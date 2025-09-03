@@ -20,14 +20,18 @@ public class Calculator {
         return a * b;
     }
 
-    // Divide two numbers (note: no error handling yet)
+    // Divide two numbers with error handling
     public static int divide(int a, int b) {
+        if (b == 0) {
+            System.out.println("Error: Division by zero is not allowed.");
+            return 0; // return a safe default value
+        }
         return a / b;
     }
 
     public static void main(String[] args) {
         int x = 20;
-        int y = 5;
+        int y = 0;
 
         System.out.println("Calculator Demo:");
         System.out.println(x + " + " + y + " = " + add(x, y));
